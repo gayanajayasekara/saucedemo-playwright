@@ -27,7 +27,7 @@ This framework was built as part of a QA Automation take-home assignment. It use
 ## Installation
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/saucedemo-playwright.git
+git clone https://github.com/gayanajayasekara/saucedemo-playwright.git
 cd saucedemo-playwright
 
 # 2. Install dependencies
