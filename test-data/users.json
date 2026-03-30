@@ -1,0 +1,41 @@
+{
+  "validUsers": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "description": "Standard user with full access"
+    },
+    {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "description": "User that causes performance delays"
+    }
+  ],
+  "lockedUser": {
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "description": "User that is locked out of the system"
+  },
+  "invalidUsers": [
+    {
+      "username": "wrong_user",
+      "password": "wrong_pass",
+      "description": "Completely invalid credentials"
+    },
+    {
+      "username": "standard_user",
+      "password": "wrong_pass",
+      "description": "Valid username but wrong password"
+    },
+    {
+      "username": "",
+      "password": "",
+      "description": "Empty credentials"
+    }
+  ],
+  "checkoutInfo": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "postalCode": "12345"
+  }
+}
